@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/2nfgggth-w-_c.css","style"]
+:HL["/_next/static/media/01e4147cff8141ee-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/23b7a97ae3b5c134-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8bd76523131fa0fc-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/99e609270109b47d-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c47649aa31f9e140-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/family/family.css","style"]
+:HL["/brand/undiscovered-artist-u.svg","image"]
+:HL["/family/eye-linen.svg","image"]
+:HL["/media/journal/yula-cover.jpg","image",{"imageSrcSet":"/media/journal/yula-cover-800.jpg 800w, /media/journal/yula-cover.jpg 1170w","imageSizes":"(min-width: 800px) 760px, 100vw","fetchPriority":"high"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"journal","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"yula","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"jE3WiGTlQfOYyAW9WkBw8"}
