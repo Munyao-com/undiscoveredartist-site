@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/media/artwork/peace.jpg","image",{"imageSrcSet":"/media/artwork/peace-800.jpg 800w, /media/artwork/peace.jpg 1600w","imageSizes":"100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"jE3WiGTlQfOYyAW9WkBw8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"MyihrLLBAOEttYupM-gfm"}

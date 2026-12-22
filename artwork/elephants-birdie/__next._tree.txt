@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/media/artwork/elephants-birdie.jpg","image",{"imageSrcSet":"/media/artwork/elephants-birdie-800.jpg 800w, /media/artwork/elephants-birdie.jpg 1058w","imageSizes":"(min-width: 1320px) 1200px, 100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"artwork","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"elephants-birdie","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"jE3WiGTlQfOYyAW9WkBw8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"artwork","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"elephants-birdie","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"MyihrLLBAOEttYupM-gfm"}
