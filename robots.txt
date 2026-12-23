@@ -34,5 +34,5 @@ Allow: /
 User-Agent: CCBot
 Allow: /
 
-Host: https://undiscoveredartist.com
-Sitemap: https://undiscoveredartist.com/sitemap.xml
+Host: https://undiscovartist.com
+Sitemap: https://undiscovartist.com/sitemap.xml
