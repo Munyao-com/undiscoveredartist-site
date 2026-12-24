@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/family/u-color.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"zN_UrrHO6Mco_lqvkVSQ0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"cAOOZyQUqeVtx7iQcjCZl"}
