@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/media/artwork/origin.jpg","image",{"imageSrcSet":"/media/artwork/origin-800.jpg 800w, /media/artwork/origin.jpg 1600w","imageSizes":"(min-width: 1320px) 1200px, 100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"artwork","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"origin","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"2SHhsX85wX6FIzeNh4lLM"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"artwork","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"origin","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"D4rHF4mg4M_g-Ek1TNxVy"}
