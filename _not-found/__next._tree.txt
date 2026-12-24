@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/3k9pcnar6mhq4.css","style"]
+:HL["/_next/static/chunks/0t1rv68s6uyvr.css","style"]
 :HL["/family/family.css","style"]
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"cAOOZyQUqeVtx7iQcjCZl"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"2SHhsX85wX6FIzeNh4lLM"}
