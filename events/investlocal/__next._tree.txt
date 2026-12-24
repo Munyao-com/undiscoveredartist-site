@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0iij_698fwz4a.css","style"]
+:HL["/_next/static/chunks/3k9pcnar6mhq4.css","style"]
 :HL["/_next/static/media/01e4147cff8141ee-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/23b7a97ae3b5c134-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8bd76523131fa0fc-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/media/events/investlocal-cover.jpg","image",{"imageSrcSet":"/media/events/investlocal-cover-800.jpg 800w, /media/events/investlocal-cover.jpg 1036w","imageSizes":"(min-width: 800px) 760px, 100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"events","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"investlocal","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"7C8abXOWeuGr8IFREEcRG"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"events","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"investlocal","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"zN_UrrHO6Mco_lqvkVSQ0"}
