@@ -8,4 +8,4 @@
 :HL["/brand/undiscovered-artist-u.svg","image"]
 :HL["/family/eye-linen.svg","image"]
 :HL["/media/journal/munyaoart-has-merchandise-1.jpg","image",{"imageSrcSet":"/media/journal/munyaoart-has-merchandise-1-800.jpg 800w, /media/journal/munyaoart-has-merchandise-1.jpg 1080w","imageSizes":"(min-width: 800px) 760px, 100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"journal","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"munyaoart-has-merchandise","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"bGZ1JbgKyIygCSPnAEm2P"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"journal","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"munyaoart-has-merchandise","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"diuBF2QsVQ5e7ZXJ7xfWi"}

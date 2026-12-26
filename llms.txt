@@ -9,7 +9,7 @@ Undiscovered Artist was called Munyao Art (munyao.art) until December 2026. It i
 ## Main pages
 - [Gallery](https://undiscovartist.com/gallery): every painting, with its story
 - [Collect](https://undiscovartist.com/collect): how to buy an original, a print or a commission
-- [Store](https://undiscovartist.com/store): signed prints and apparel
+- [Store](https://undiscovartist.com/store): signed prints
 - [Story](https://undiscovartist.com/story): who Zikki is and why the art gives back
 - [Journal](https://undiscovartist.com/journal): notes behind the paintings
 - [Contact](https://undiscovartist.com/contact): zikki@munyao.com
@@ -69,18 +69,10 @@ Undiscovered Artist was called Munyao Art (munyao.art) until December 2026. It i
 ## Store
 - [Magnificent Zebra 11"x14" Canvas Print](https://undiscovartist.com/store/magnificentzebraprint)
 - [Pugsy 11"x14" Canvas Print](https://undiscovartist.com/store/pugsy-prints)
-- [Watoto wa Makindu Limited Edition Navy Crewneck](https://undiscovartist.com/store/watoto-wa-makindu-limited-edition-navy-crewneck)
-- [Watoto wa Makindu White T-Shirt](https://undiscovartist.com/store/watoto-wa-makindu-white-t-shirt)
-- [Watoto wa Makindu Orange T-Shirt](https://undiscovartist.com/store/nvn8zpii1wfkktz5pvcx0mgtnak60b)
-- [Makindu Tree Green T-Shirt](https://undiscovartist.com/store/watoto-wa-makindu-green-t-shirt)
-- [Watoto wa Makindu Navy T-Shirt](https://undiscovartist.com/store/watoto-wa-makindu-navy-t-shirt)
-- [Matumaini (Hope) Africa Charcoal T-Shirt](https://undiscovartist.com/store/matumaini-hope-africa-charcoal-t-shirt)
 - [Sunny Side Hippo 11"x14" Canvas Print](https://undiscovartist.com/store/sunny-side-hippo-11x14-limited-edition-print)
 - [Golf Tiger 11"x14" Canvas Print](https://undiscovartist.com/store/golfs-tiger-where-the-green-meets-the-wild)
 - [Hydro 11"x14" Canvas Print](https://undiscovartist.com/store/hydro-a-limited-edition-print-series)
 - [So Saxy 11"x14" Canvas Print](https://undiscovartist.com/store/so-saxy-the-rhythmic-pulse-of-jazz-and-generosity)
-- [Makindu Tote Bag](https://undiscovartist.com/store/makindu-tote-bag)
-- [Makindu Tree White T-Shirt](https://undiscovartist.com/store/makindu-tree-white-t-shirt)
 - [Golden Baobab 11"x14" Canvas Print](https://undiscovartist.com/store/golden-baobab-print)
 - [Onion 11"x14" Canvas Print](https://undiscovartist.com/store/onion-11x14-limited-edition-signed-prints)
 - [Leo the Lion 11"x14" Canvas Print](https://undiscovartist.com/store/leo-the-lion-11x14-limited-edition-prints)
