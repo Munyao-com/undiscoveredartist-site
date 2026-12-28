@@ -15,6 +15,6 @@
 .mp-asking { aspect-ratio: auto !important; height: auto !important; display: flex; }
 .mp-ask { flex: 1; min-height: 240px; padding: clamp(14px, 4vw, 32px); display: flex; flex-direction: column; justify-content: center; }
 .mp-ask .mp-row { max-width: 440px; }
-.mp-ask .mp-link { align-self: flex-start; }
+.mp-ask .mp-link { align-self: flex-start; color: var(--mp-ink); }
 .mp-choices { all: unset; cursor: pointer; text-decoration: underline; }
 .mp-choices:focus-visible { outline: 3px solid #f5c400; outline-offset: 3px; }
